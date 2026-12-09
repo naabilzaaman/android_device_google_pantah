@@ -10,3 +10,8 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_panther.mk \
     $(LOCAL_DIR)/halcyon_panther.mk \
     $(LOCAL_DIR)/halcyon_cheetah.mk
+
+COMMON_LUNCH_CHOICES := \
+    halcyon_panther-cp2a-userdebug \
+    halcyon_panther-cp2a-user \
+    halcyon_cheetah-cp2a-userdebug
