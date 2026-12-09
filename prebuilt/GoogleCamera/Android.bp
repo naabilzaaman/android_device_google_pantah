@@ -2,7 +2,6 @@ android_app_import {
     name: "GoogleCamera",
     apk: "GoogleCamera.apk",
     presigned: true,
-    preprocessed: true,
     dex_preopt: {
         enabled: false,
     },
