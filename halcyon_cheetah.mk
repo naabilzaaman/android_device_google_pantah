@@ -80,5 +80,3 @@ $(call inherit-product, $(VENDOR_PATH)/$(DEVICE_CODENAME)-vendor.mk)
 WITH_GMS := true
 
 # Set Maintainer Name
-HALCYON_MAINTAINER := Nabil Zaman
-HALCYON_BUILD_TYPE := Unofficial
