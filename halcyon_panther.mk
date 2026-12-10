@@ -13,7 +13,7 @@ TARGET_SUPPORTS_64_BIT_APPS := true
 TARGET_ENABLE_BLUR := true
 
 HALCYON_MAINTAINER := Nabil Zaman
-HALCYON_BUILD_TYPE := Unofficial
+HALCYON_BUILD_TYPE := Official
 
 # Inherit AOSP device configuration first
 $(call inherit-product, $(DEVICE_PATH)/aosp_$(DEVICE_CODENAME).mk)
