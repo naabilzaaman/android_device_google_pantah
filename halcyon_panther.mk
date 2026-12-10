@@ -11,7 +11,7 @@ VENDOR_PATH := vendor/google/panther
 WITH_GMS := true
 TARGET_SUPPORTS_64_BIT_APPS := true
 TARGET_ENABLE_BLUR := true
-
+HALCYON_BUILD_TYPE := Beta
 
 # Inherit AOSP device configuration first
 $(call inherit-product, $(DEVICE_PATH)/aosp_$(DEVICE_CODENAME).mk)
@@ -46,4 +46,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 # Bundle official Google Camera and override Aperture
 PRODUCT_PACKAGES += \
     GoogleCamera
-HALCYON_BUILD_TYPE := Beta
