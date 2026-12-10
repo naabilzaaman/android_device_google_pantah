@@ -79,4 +79,3 @@ $(call inherit-product, $(VENDOR_PATH)/$(DEVICE_CODENAME)-vendor.mk)
 # Include Google Apps (GApps)
 WITH_GMS := true
 
-# Set Maintainer Name
