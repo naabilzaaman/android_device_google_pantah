@@ -1,0 +1,111 @@
+android_app_import {
+    name: "NexusLauncherRelease",
+    apk: "NexusLauncherRelease.apk",
+    overrides: [
+        "Home",
+        "Launcher2",
+        "Launcher3",
+        "Launcher3QuickStep",
+        "Launcher3QuickStepGo",
+        "NestQuickStep",
+        "NestQuickStepGo",
+    ],
+    presigned: true,
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+    required: [
+        "privapp-permissions-com.google.android.apps.nexuslauncher.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-com.google.android.apps.nexuslauncher.xml",
+    src: "privapp-permissions-com.google.android.apps.nexuslauncher.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "WallpaperPickerGoogleRelease",
+    apk: "WallpaperPickerGoogleRelease.apk",
+    overrides: [
+        "WallpaperPicker",
+        "WallpaperPicker2",
+    ],
+    presigned: true,
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+    required: [
+        "privapp-permissions-com.google.android.apps.wallpaper.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-com.google.android.apps.wallpaper.xml",
+    src: "privapp-permissions-com.google.android.apps.wallpaper.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "GoogleWallpaperDataClient",
+    apk: "GoogleWallpaperDataClient.apk",
+    presigned: true,
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+}
+
+android_app_import {
+    name: "PixelThemesStub2022_and_newer",
+    apk: "PixelThemesStub2022_and_newer.apk",
+    overrides: [
+        "ThemePicker",
+    ],
+    presigned: true,
+    privileged: false,
+    product_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+}
+
+android_app_import {
+    name: "CustomizationBundlePrebuiltFullVersion",
+    apk: "CustomizationBundlePrebuiltFullVersion.apk",
+    presigned: true,
+    privileged: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+}
+
+android_app_import {
+    name: "DeviceIntelligenceNetworkPrebuiltAstrea",
+    apk: "DeviceIntelligenceNetworkPrebuiltAstrea.apk",
+    presigned: true,
+    privileged: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+    required: [
+        "privapp-permissions-com.google.android.as.oss.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-com.google.android.as.oss.xml",
+    src: "privapp-permissions-com.google.android.as.oss.xml",
+    sub_dir: "permissions",
+    product_specific: true,
+}

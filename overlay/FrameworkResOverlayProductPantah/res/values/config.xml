@@ -18,4 +18,5 @@
         <item>0.584</item>
         <item>0.792</item>
     </string-array>
+    <string name="config_recentsComponentName" translatable="false">com.google.android.apps.nexuslauncher/com.android.quickstep.RecentsActivity</string>
 </resources>
