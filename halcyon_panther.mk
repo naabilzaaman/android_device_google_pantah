@@ -54,4 +54,3 @@ PRODUCT_PACKAGES += \
     GoogleWallpaperDataClient \
     PixelThemesStub2022_and_newer \
     CustomizationBundlePrebuiltFullVersion \
-    DeviceIntelligenceNetworkPrebuiltAstrea

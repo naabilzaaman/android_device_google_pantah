@@ -89,23 +89,4 @@ android_app_import {
     },
 }
 
-android_app_import {
-    name: "DeviceIntelligenceNetworkPrebuiltAstrea",
-    apk: "DeviceIntelligenceNetworkPrebuiltAstrea.apk",
-    presigned: true,
-    privileged: true,
-    product_specific: true,
-    dex_preopt: {
-        enabled: true,
-    },
-    required: [
-        "privapp-permissions-com.google.android.as.oss.xml",
-    ],
-}
 
-prebuilt_etc {
-    name: "privapp-permissions-com.google.android.as.oss.xml",
-    src: "privapp-permissions-com.google.android.as.oss.xml",
-    sub_dir: "permissions",
-    product_specific: true,
-}
