@@ -13,7 +13,8 @@ TARGET_SUPPORTS_64_BIT_APPS := true
 TARGET_ENABLE_BLUR := true
 
 # Inherit AOSP device configuration first
-$(call inherit-product, $(DEVICE_PATH)/aosp_$(DEVICE_CODENAME).mk)
+$(call inherit-product, device/google/gs201/aosp_common.mk)
+$(call inherit-product, $(DEVICE_PATH)/device-$(DEVICE_CODENAME).mk)
 
 # Inherit common Halcyon configuration AFTER AOSP so Halcyon overrides take precedence
 $(call inherit-product, vendor/halcyon/config/common.mk)
