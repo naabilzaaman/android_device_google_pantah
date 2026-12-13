@@ -19,6 +19,7 @@ android_app_import {
     required: [
         "privapp-permissions-com.google.android.apps.nexuslauncher.xml",
     ],
+    enforce_uses_libs: false,
 }
 
 prebuilt_etc {
@@ -44,6 +45,7 @@ android_app_import {
     required: [
         "privapp-permissions-com.google.android.apps.wallpaper.xml",
     ],
+    enforce_uses_libs: false,
 }
 
 prebuilt_etc {
@@ -62,6 +64,7 @@ android_app_import {
     dex_preopt: {
         enabled: true,
     },
+    enforce_uses_libs: false,
 }
 
 android_app_import {
@@ -76,6 +79,7 @@ android_app_import {
     dex_preopt: {
         enabled: true,
     },
+    enforce_uses_libs: false,
 }
 
 android_app_import {
@@ -87,6 +91,7 @@ android_app_import {
     dex_preopt: {
         enabled: true,
     },
+    enforce_uses_libs: false,
 }
 
 
