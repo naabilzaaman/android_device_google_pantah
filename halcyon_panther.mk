@@ -47,10 +47,9 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 PRODUCT_PACKAGES += \
     GoogleCamera
 
-# Stock Pixel Launcher, Wallpaper & Theme Suite (CP4A.261205.008.B2)
+# Stock Pixel Launcher, Wallpaper & Theme Suite (CP2A.260605.012)
 PRODUCT_PACKAGES += \
     NexusLauncherRelease \
     WallpaperPickerGoogleRelease \
-    GoogleWallpaperDataClient \
     PixelThemesStub2022_and_newer \
-    CustomizationBundlePrebuiltFullVersion \
+    CustomizationBundlePrebuiltFullVersion
