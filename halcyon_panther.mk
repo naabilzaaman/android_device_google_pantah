@@ -52,4 +52,5 @@ PRODUCT_PACKAGES += \
     NexusLauncherRelease \
     WallpaperPickerGoogleRelease \
     PixelThemesStub2022_and_newer \
-    CustomizationBundlePrebuiltFullVersion
+    CustomizationBundlePrebuiltFullVersion \
+    CustomIconsPrebuilt
