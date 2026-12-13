@@ -20,6 +20,7 @@ android_app_import {
         "privapp-permissions-com.google.android.apps.nexuslauncher.xml",
     ],
     enforce_uses_libs: false,
+    preprocessed: true,
 }
 
 prebuilt_etc {
@@ -46,6 +47,7 @@ android_app_import {
         "privapp-permissions-com.google.android.apps.wallpaper.xml",
     ],
     enforce_uses_libs: false,
+    preprocessed: true,
 }
 
 prebuilt_etc {
@@ -65,6 +67,7 @@ android_app_import {
         enabled: true,
     },
     enforce_uses_libs: false,
+    preprocessed: true,
 }
 
 android_app_import {
@@ -80,6 +83,7 @@ android_app_import {
         enabled: true,
     },
     enforce_uses_libs: false,
+    preprocessed: true,
 }
 
 android_app_import {
@@ -92,6 +96,7 @@ android_app_import {
         enabled: true,
     },
     enforce_uses_libs: false,
+    preprocessed: true,
 }
 
 
