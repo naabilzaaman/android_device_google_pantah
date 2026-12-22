@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="config_defaultOnDeviceIntelligenceService">com.google.android.aicore/com.google.android.apps.aicore.service.AiCoreGatewayService</string>
-    <string name="config_defaultOnDeviceSandboxedInferenceService">com.google.android.aicore/com.google.android.apps.aicore.service.AiCoreNonIsolatedInferenceService</string>
-</resources>
