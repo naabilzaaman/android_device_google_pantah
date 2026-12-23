@@ -37,10 +37,10 @@ PRODUCT_MODEL := Pixel 7
 PRODUCT_MANUFACTURER := Google
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="panther-user 17 CP3A.261005.002.A1 16269273 release-keys" \
-    BuildSystemDesc="generic_system_google-user 17 CP3A.261005.002.A1 16269273 release-keys" \
-    BuildFingerprint=google/panther/panther:17/CP3A.261005.002.A1/16269273:user/release-keys \
-    BuildSystemFingerprint=google/generic_system_google/generic:17/CP3A.261005.002.A1/16269273:user/release-keys \
+    BuildDesc="panther-user 17 CP4A.261205.008.B2 16937301 release-keys" \
+    BuildSystemDesc="generic_system_google-user 17 CP4A.261205.008.B2 16937301 release-keys" \
+    BuildFingerprint=google/panther/panther:17/CP4A.261205.008.B2/16937301:user/release-keys \
+    BuildSystemFingerprint=google/generic_system_google/generic:17/CP4A.261205.008.B2/16937301:user/release-keys \
     DeviceProduct=$(DEVICE_CODENAME)
 
 # Bundle official Google Camera and override Aperture
