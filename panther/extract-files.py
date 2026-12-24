@@ -81,7 +81,6 @@ def fix_vendor_file_list(file_list: FileList):
     # gpsd depends on android.hardware.sensors-V2-ndk & android.hardware.sensors-V3-ndk
     disable_checkelf_file_paths = [
         'vendor/bin/hw/gpsd',
-        'vendor/lib64/hw/flp.default.so',
         'vendor/lib64/hw/gps.default.so',
     ]
     for file_path in disable_checkelf_file_paths:
