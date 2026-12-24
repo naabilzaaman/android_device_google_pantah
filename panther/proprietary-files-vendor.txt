@@ -2176,3 +2176,7 @@ vendor/firmware/carrierconfig/manifests/fed9edb51171da50cbc2d8424b7b09b0f6cf2096
 vendor/firmware/carrierconfig/manifests/fedbdd12310217fcbdf2234d3f70cb67385ab463
 vendor/firmware/carrierconfig/manifests_symbolic_link_mapping
 vendor/firmware/carrierconfig/release-label
+
+# USF sensor HAL flags
+vendor/lib/usf_sensor_hal_flags_c_lib.so
+vendor/lib64/usf_sensor_hal_flags_c_lib.so
