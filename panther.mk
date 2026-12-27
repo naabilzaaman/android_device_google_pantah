@@ -7,17 +7,12 @@ DEVICE_PATH := device/google/pantah
 DEVICE_CODENAME := panther
 VENDOR_PATH := vendor/google/panther
 
-# Halcyon Flags (defined before inheriting vendor/halcyon/config/common.mk)
-WITH_GMS := true
-TARGET_SUPPORTS_64_BIT_APPS := true
-TARGET_ENABLE_BLUR := true
-
 # Inherit AOSP device configuration first
 $(call inherit-product, device/google/gs201/aosp_common.mk)
 $(call inherit-product, $(DEVICE_PATH)/device-$(DEVICE_CODENAME).mk)
 
-# Inherit common Halcyon configuration AFTER AOSP so Halcyon overrides take precedence
-$(call inherit-product, vendor/halcyon/config/common.mk)
+# Inherit common Halcyon configuration AFTER AOSP so starlight overrides take precedence
+$(call inherit-product, vendor/starlight/config/common_full_phone.mk)
 
 # Inherit proprietary vendor blobs
 $(call inherit-product, $(VENDOR_PATH)/$(DEVICE_CODENAME)-vendor.mk)
@@ -30,7 +25,7 @@ TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
 # Device identifier (must come after all inclusions)
-PRODUCT_NAME := halcyon_$(DEVICE_CODENAME)
+PRODUCT_NAME := $(DEVICE_CODENAME)
 PRODUCT_DEVICE := $(DEVICE_CODENAME)
 PRODUCT_BRAND := google
 PRODUCT_MODEL := Pixel 7
