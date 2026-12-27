@@ -4,8 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/halcyon_panther.mk
-
-COMMON_LUNCH_CHOICES := \
-    halcyon_panther-cp2a-userdebug \
-    halcyon_panther-cp2a-user
+    $(LOCAL_DIR)/panther.mk
