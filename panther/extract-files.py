@@ -58,6 +58,20 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('ro.build.type=userdebug', 'ro.debuggable=1'),
     'vendor/lib64/libexynosdisplay.so': blob_fixup()
         .replace_needed('com.google.hardware.pixel.display-V23-ndk.so', 'com.google.hardware.pixel.display-V21-ndk.so'),
+    'vendor/lib64/libExynosHWCService.so': blob_fixup()
+        .replace_needed('com.google.hardware.pixel.display-V23-ndk.so', 'com.google.hardware.pixel.display-V21-ndk.so'),
+    'vendor/bin/hw/android.hardware.composer.hwc3-service.pixel': blob_fixup()
+        .replace_needed('com.google.hardware.pixel.display-V23-ndk.so', 'com.google.hardware.pixel.display-V21-ndk.so'),
+    'vendor/lib64/sensors.usf.so': blob_fixup()
+        .replace_needed('com.google.hardware.pixel.display-V15-ndk.so', 'com.google.hardware.pixel.display-V21-ndk.so'),
+    'vendor/lib64/libpixelstats.so': blob_fixup()
+        .replace_needed('android.frameworks.stats-V3-ndk.so', 'android.frameworks.stats-V2-ndk.so'),
+    'vendor/bin/hw/android.hardware.power-service.pixel-libperfmgr': blob_fixup()
+        .replace_needed('android.frameworks.stats-V3-ndk.so', 'android.frameworks.stats-V2-ndk.so'),
+    'vendor/bin/hw/android.hardware.thermal-service.pixel': blob_fixup()
+        .replace_needed('android.frameworks.stats-V3-ndk.so', 'android.frameworks.stats-V2-ndk.so'),
+    'vendor/bin/hw/android.hardware.usb-service': blob_fixup()
+        .replace_needed('android.frameworks.stats-V3-ndk.so', 'android.frameworks.stats-V2-ndk.so'),
 }  # fmt: skip
 
 extract_fns: extract_fns_user_type = {
