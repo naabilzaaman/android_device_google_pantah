@@ -56,6 +56,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/etc/init/init.storage.rc',
     ) : blob_fixup()
         .regex_replace('ro.build.type=userdebug', 'ro.debuggable=1'),
+    'vendor/lib64/libexynosdisplay.so': blob_fixup()
+        .replace_needed('com.google.hardware.pixel.display-V23-ndk.so', 'com.google.hardware.pixel.display-V21-ndk.so'),
 }  # fmt: skip
 
 extract_fns: extract_fns_user_type = {
