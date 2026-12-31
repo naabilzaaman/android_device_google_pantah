@@ -7,8 +7,7 @@ DEVICE_PATH := device/google/pantah
 DEVICE_CODENAME := panther
 VENDOR_PATH := vendor/google/panther
 
-# Halcyon Flags (defined before inheriting vendor/halcyon/config/common.mk)
-WITH_GMS := true
+# Halcyon Flags (defined before inheriting vendor/aospa/target/product/aospa-target.mk)
 TARGET_SUPPORTS_64_BIT_APPS := true
 TARGET_ENABLE_BLUR := true
 
@@ -17,7 +16,8 @@ $(call inherit-product, device/google/gs201/aosp_common.mk)
 $(call inherit-product, $(DEVICE_PATH)/device-$(DEVICE_CODENAME).mk)
 
 # Inherit common Halcyon configuration AFTER AOSP so Halcyon overrides take precedence
-$(call inherit-product, vendor/halcyon/config/common.mk)
+TARGET_BOOT_ANIMATION_RES := 1080
+$(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
 # Inherit proprietary vendor blobs
 $(call inherit-product, $(VENDOR_PATH)/$(DEVICE_CODENAME)-vendor.mk)
@@ -38,7 +38,6 @@ PRODUCT_MANUFACTURER := Google
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="panther-user 17 CP4A.261205.008.B2 16937301 release-keys" \
-    BuildSystemDesc="generic_system_google-user 17 CP4A.261205.008.B2 16937301 release-keys" \
     BuildFingerprint=google/panther/panther:17/CP4A.261205.008.B2/16937301:user/release-keys \
     BuildSystemFingerprint=google/generic_system_google/generic:17/CP4A.261205.008.B2/16937301:user/release-keys \
     DeviceProduct=$(DEVICE_CODENAME)
