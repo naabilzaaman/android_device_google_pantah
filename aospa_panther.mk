@@ -45,3 +45,4 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 # Bundle official Google Camera and override Aperture
 PRODUCT_PACKAGES += \
     GoogleCamera
+FORCE_USE_ANDROIDMK_FOR_WPA_CONF := true
