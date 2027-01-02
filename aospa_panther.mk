@@ -7,17 +7,16 @@ DEVICE_PATH := device/google/pantah
 DEVICE_CODENAME := panther
 VENDOR_PATH := vendor/google/panther
 
-# Halcyon Flags (defined before inheriting vendor/aospa/target/product/aospa-target.mk)
+# Arcvelle-OS Flags (defined before inheriting vendor/aospa/target/product/aospa-target.mk)
 TARGET_SUPPORTS_64_BIT_APPS := true
 TARGET_ENABLE_BLUR := true
+TARGET_BOOT_ANIMATION_RES := 1080
+FORCE_USE_ANDROIDMK_FOR_WPA_CONF := true
+$(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
 # Inherit AOSP device configuration first
 $(call inherit-product, device/google/gs201/aosp_common.mk)
 $(call inherit-product, $(DEVICE_PATH)/device-$(DEVICE_CODENAME).mk)
-
-# Inherit common Halcyon configuration AFTER AOSP so Halcyon overrides take precedence
-TARGET_BOOT_ANIMATION_RES := 1080
-$(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
 # Inherit proprietary vendor blobs
 $(call inherit-product, $(VENDOR_PATH)/$(DEVICE_CODENAME)-vendor.mk)
@@ -25,12 +24,8 @@ $(call inherit-product, $(VENDOR_PATH)/$(DEVICE_CODENAME)-vendor.mk)
 # Disable AOSP GSI artifact path check (required when bundling vendor/gms into /system)
 PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS := false
 
-# Boot animation
-TARGET_SCREEN_HEIGHT := 2400
-TARGET_SCREEN_WIDTH := 1080
-
 # Device identifier (must come after all inclusions)
-PRODUCT_NAME := halcyon_$(DEVICE_CODENAME)
+PRODUCT_NAME := aospa_$(DEVICE_CODENAME)
 PRODUCT_DEVICE := $(DEVICE_CODENAME)
 PRODUCT_BRAND := google
 PRODUCT_MODEL := Pixel 7
@@ -45,4 +40,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 # Bundle official Google Camera and override Aperture
 PRODUCT_PACKAGES += \
     GoogleCamera
-FORCE_USE_ANDROIDMK_FOR_WPA_CONF := true
